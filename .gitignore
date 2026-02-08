@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+out/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio user/local files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# NuGet
+packages/
+
+# Build logs
+*.log
